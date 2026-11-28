@@ -2,11 +2,11 @@ $ErrorActionPreference = 'Stop';
 
 $toolsDir = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 
-$url64 = 'https://storage.googleapis.com/cloud-sdk-release/google-cloud-cli-593.0.0-windows-x86_64.zip'
-$checksum64 = '8fbdc9d644ffdd25a7f515c2643edc87100d3d48be9d3aa635454f6d7fb6a53c'
+$url64 = 'https://storage.googleapis.com/cloud-sdk-release/google-cloud-cli-594.0.1-windows-x86_64.zip'
+$checksum64 = '9612ee5a32a13e917fda84a0dce8028264c3fec1e8ca2738d1d43c312c675332'
 
-$url32 = 'https://storage.googleapis.com/cloud-sdk-release/google-cloud-cli-593.0.0-windows-x86.zip'
-$checksum32 = 'efb31b7f685035a637692beda552a1401115488e35c6bac2fa46e9ed668b433e'
+$url32 = 'https://storage.googleapis.com/cloud-sdk-release/google-cloud-cli-594.0.1-windows-x86.zip'
+$checksum32 = '8bd7f2c1a525483c694fda6c5c5c7b21a3b348ed8942505ed8d406bcb6c7023f'
 
 # The following implementation is a workaround for the issue with symlinks in the package
 # Please refer to this issue for more details: https://github.com/glucn/chocolatey-packages/issues/3
