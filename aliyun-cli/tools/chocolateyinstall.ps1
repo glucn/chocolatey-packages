@@ -1,8 +1,8 @@
 ﻿$ErrorActionPreference = 'Stop';
 
 $toolsDir = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url64 = 'https://aliyuncli.alicdn.com/aliyun-cli-windows-3.6.6-amd64.zip'
-$checksum64 = 'd321bfa64faa2ba9077ea52479fbe6161538f7795dd834a50bdaeee969831900'
+$url64 = 'https://aliyuncli.alicdn.com/aliyun-cli-windows-3.6.7-amd64.zip'
+$checksum64 = '128f7b319877df5915e215c07238fa0ea2666de9958917a6725b4155c6d9b7e3'
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
